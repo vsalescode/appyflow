@@ -7,6 +7,10 @@ O repositório já contém autenticação single-user, currículo mestre, perfil
 preferências, descoberta e matching de vagas, pipeline de candidaturas e geração
 bilíngue de currículos em LaTeX e PDF. A automação diária ainda será adicionada.
 
+## Tecnologias
+
+TypeScript, Next.js 16 e React 19 com Tailwind CSS, Prisma 7 com PostgreSQL, validação com Zod, senhas com Argon2, testes com Vitest (unitários e de integração) e Docker Compose para a aplicação, o banco e o worker de busca.
+
 ## Requisitos
 
 - Node.js 24 ou superior;
